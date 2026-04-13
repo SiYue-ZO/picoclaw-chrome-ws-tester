@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "PicoClaw WS Tester",
+  "version": "0.1.0",
+  "description": "Inject a PicoClaw websocket tester into the Launcher page.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "tabs"
+  ],
+  "action": {
+    "default_title": "PicoClaw WS Tester",
+    "default_popup": "popup.html"
+  }
+}

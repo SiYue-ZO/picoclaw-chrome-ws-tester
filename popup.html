@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PicoClaw WS Tester</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup">
+      <h1>PicoClaw WS Tester</h1>
+      <p class="hint">
+        这个扩展不会直接在 popup 里建连。它会把测试面板注入到 Launcher 页面，用页面自己的登录态完成调试。
+      </p>
+
+      <div class="card">
+        <div class="label">当前标签页</div>
+        <div id="tab-url" class="mono">检测中...</div>
+      </div>
+
+      <div id="status" class="status">检测中</div>
+
+      <div class="actions">
+        <button id="open-launcher" type="button">打开 Launcher</button>
+        <button id="inject-tester" type="button">注入测试面板</button>
+      </div>
+
+      <ol class="steps">
+        <li>先在 `http://127.0.0.1:18800/` 登录 Launcher。</li>
+        <li>回到 Launcher 标签页后点击“注入测试面板”。</li>
+        <li>在页面右下角面板里获取 token、连接、发消息。</li>
+      </ol>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+  </html>
