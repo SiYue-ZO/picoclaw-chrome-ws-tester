@@ -1,5 +1,7 @@
 # PicoClaw WS Tester Chrome Extension
 
+> 基于 2026/4/13 main
+
 这是一个最小可测试的 Chrome 扩展示例，用来在 Launcher 页面里调试 PicoClaw WebSocket。
 
 ## 为什么这个扩展不在 popup 里直接建连
